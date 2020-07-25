@@ -12,3 +12,7 @@ O Informativus fornece _EntryPoints_ para PlugIns nas seguintes funcionalidades:
 **Barra de status**
 
 ![Tela principal - Informacoes base](https://i.imgur.com/nDE22La.png)
+
+**Dicionário de dados**
+
+![](https://i.imgur.com/Jy0nS92.png)![Dicionario dados - Opcoes](https://i.imgur.com/bQI5spp.png)
