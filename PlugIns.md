@@ -16,3 +16,7 @@ O Informativus fornece _EntryPoints_ para PlugIns nas seguintes funcionalidades:
 **Dicionário de dados**
 
 ![](https://i.imgur.com/Jy0nS92.png)![Dicionario dados - Opcoes](https://i.imgur.com/bQI5spp.png)
+
+**Resultado da consulta**
+
+![](https://i.imgur.com/R4yXH0Y.png)
