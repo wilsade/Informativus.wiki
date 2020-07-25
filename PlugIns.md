@@ -1,9 +1,14 @@
 ## O Informativus fornece _EntryPoints_ para PlugIns nas seguintes funcionalidades:
 
 1. Tela de listagem de bases SQLServer;
+   1. É possível adicionar colunas exibindo informações da base;
 2. Barra de status da janela principal;
-3. Dicionário de dados;
-4. Resultado da consulta;
+   1. É possível adicionar informações da base de dados na barra de status;
+3. Dicionário de dados:
+   1. Exibir informações de cada coluna com base no dicionário próprio;
+   2. Gerar código com base no dicionário;
+4. Resultado da consulta:
+   1. É possível, por exemplo, gerar código com base no resultado da consulta;
 
 ## Segue abaixo telas demonstrando o uso
 
