@@ -10,14 +10,17 @@
 ### Tela de conexão / Bases do Servidor
 
 ![Mostrar bases do servidor SQL Server](https://i.imgur.com/UgFM9WZ.png)![Informacoes da base](https://i.imgur.com/aA1RoO1.png)
+***
 
 ### Barra de status
 
 ![Tela principal - Informacoes base](https://i.imgur.com/nDE22La.png)
+***
 
 ### Dicionário de dados
 
 ![](https://i.imgur.com/Jy0nS92.png)![Dicionario dados - Opcoes](https://i.imgur.com/bQI5spp.png)
+***
 
 ### Resultado da consulta
 
