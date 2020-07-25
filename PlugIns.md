@@ -1,4 +1,4 @@
-## O Informativus fornece _EntryPoints_ para PlugIns nas seguintes funcionalidades:
+### O Informativus fornece _EntryPoints_ para PlugIns nas seguintes funcionalidades:
 
 1. Tela de listagem de bases SQLServer;
    1. É possível adicionar colunas exibindo informações da base;
