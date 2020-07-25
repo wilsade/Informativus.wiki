@@ -14,6 +14,6 @@
 * Profiler;
 * Geração de código;
 * Dicionário de dados;
-* Suporte à PlugIns;
+* Suporte à [PlugIns](https://github.com/wilsade/Informativus/wiki/PlugIns);
 
 Clique [aqui](https://github.com/wilsade/Informativus/wiki/Release-Notes) para acessar as novidades da versão.
