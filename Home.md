@@ -1,0 +1,16 @@
+# Ferramenta para banco de dados: SQL e Oracle
+
+* Fácil acesso ao Metadados:
+  * Campos;
+  * Chaves primárias;
+  * Índices;
+  * Chaves estrangeiras;
+  * Triggers;
+  * Views;
+* Consultas:
+  * Parser;
+  * Intellisense;
+  * Exportação;
+* Profiler;
+* Geração de código;
+* Suporte à PlugIns;
