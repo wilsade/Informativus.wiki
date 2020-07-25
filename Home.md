@@ -14,3 +14,5 @@
 * Profiler;
 * Geração de código;
 * Suporte à PlugIns;
+
+Clique [aqui](https://github.com/wilsade/Informativus/wiki/Release-Notes) para acessar as novidades da versão.
