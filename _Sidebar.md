@@ -5,3 +5,4 @@
   * [1 - Informações da base](https://github.com/wilsade/Informativus/wiki/PlugIns:-Informa%C3%A7%C3%B5es-da-base)
   * [2.1 - Dicionário de dados](https://github.com/wilsade/Informativus/wiki/PlugIns:-Dicion%C3%A1rio-de-dados)
   * [2.2 - Dicionário de dados - Menu de contexto](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Dicion%C3%A1rio-de-dados)
+  * [3 - Resultado de consulta](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta)
