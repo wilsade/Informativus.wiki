@@ -4,3 +4,4 @@
   * [Como fazer](https://github.com/wilsade/Informativus/wiki/PlugIns:-Como-fazer)
   * [1 - Informações da base](https://github.com/wilsade/Informativus/wiki/PlugIns:-Informa%C3%A7%C3%B5es-da-base)
   * [2.1 - Dicionário de dados](https://github.com/wilsade/Informativus/wiki/PlugIns:-Dicion%C3%A1rio-de-dados)
+  * [2.2 - Dicionário de dados - Menu de contexto](https://github.com/wilsade/Informativus/wiki/PlugIns:-Dicion%C3%A1rio-de-dados---Menu-de-contexto)
