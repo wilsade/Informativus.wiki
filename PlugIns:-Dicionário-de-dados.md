@@ -10,3 +10,5 @@ Segue abaixo os passos necessários para implementar este PlugIn:
   * construtor sem parâmetros;
   * Decore com o atributo: WSP.Lib.PlugInIdentifier;
   * Implemente a interface: Informativus.Comuns.PlugIns.IInformativusDicionario;
+
+**IMPORTANTE**: Apenas 1 (um) PlugIn de dicionário de dados é registrado.
