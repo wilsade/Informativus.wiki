@@ -1,4 +1,4 @@
-Os PlugIns não mais são do que DLLs .NET que implementam interfaces definidas nas bibliotecas do Informativus.
+#### Os PlugIns não mais são do que DLLs .NET que implementam interfaces definidas nas bibliotecas do Informativus.
 Basicamente, para implementar um PlugIn é necessário:
 1. Criar um projeto: Class Library:
    1. Framework mínimo: v4.7.2;
@@ -10,5 +10,5 @@ Basicamente, para implementar um PlugIn é necessário:
    1. Opções | PlugIns | Carregar PlugIn;
 1. Selecionar a sua DLL.
 
-O Informativus irá copiar a sua DLL para a subpasta "PlugIns" presente no diretório de instalação.
-Também é possível apenas copiar a DLL e colar na pasta "PlugIns". 
+O Informativus irá copiar a sua DLL para a subpasta "PlugIns" presente no diretório de instalação.<br/>
+Também é possível apenas copiar a DLL para a pasta "PlugIns". 
