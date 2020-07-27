@@ -4,5 +4,5 @@
   * [Como fazer](https://github.com/wilsade/Informativus/wiki/PlugIns:-Como-fazer)
   * [Informações da base](https://github.com/wilsade/Informativus/wiki/PlugIns:-Informa%C3%A7%C3%B5es-da-base)
   * [Dicionário de dados](https://github.com/wilsade/Informativus/wiki/PlugIns:-Dicion%C3%A1rio-de-dados)
-  * [Dicionário de dados - Menu de contexto](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Dicion%C3%A1rio-de-dados)
-  * [Resultado de consulta](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta)
+  * [Menu para Dicionário de dados](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Dicion%C3%A1rio-de-dados)
+  * [Menu para Resultado de consulta](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta)
