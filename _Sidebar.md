@@ -2,4 +2,4 @@
 * [Novidades da versão](https://github.com/wilsade/Informativus/wiki/Release-Notes)
 * [PlugIns - Visão geral](https://github.com/wilsade/Informativus/wiki/PlugIns)
   * [Como fazer](https://github.com/wilsade/Informativus/wiki/PlugIns:-Como-fazer)
-  * [1. Informações da base](https://github.com/wilsade/Informativus/wiki/PlugIns:-Informa%C3%A7%C3%B5es-da-base)
+  * [1 - Informações da base](https://github.com/wilsade/Informativus/wiki/PlugIns:-Informa%C3%A7%C3%B5es-da-base)
