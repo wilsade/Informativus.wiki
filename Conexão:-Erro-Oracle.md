@@ -10,3 +10,6 @@ Se você já verificou os dois primeiros passos e, mesmo assim, é apresentada t
 Para isso, siga os seguinte passos:
 
 1. Certifique-se de que o Informativus **está fechado**;
+1. Identifique onde está o executável **Corflags** em seu computador;
+1. Copie o Corflags.exe para a pasta de instalação do Informativus; 
+1. Abra o prompt de comando **como ADM**;
