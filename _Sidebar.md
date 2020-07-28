@@ -6,3 +6,4 @@
   * [Dicionário de dados](https://github.com/wilsade/Informativus/wiki/PlugIns:-Dicion%C3%A1rio-de-dados)
   * [Menu para Dicionário de dados](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Dicion%C3%A1rio-de-dados)
   * [Menu para Resultado de consulta](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta)
+* [Sessão de querys](https://github.com/wilsade/Informativus/wiki/Sess%C3%A3o-de-Querys)
