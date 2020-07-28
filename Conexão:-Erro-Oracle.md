@@ -13,3 +13,7 @@ Para isso, siga os seguinte passos:
 1. Identifique onde está o executável **Corflags** em seu computador;
 1. Copie o Corflags.exe para a pasta de instalação do Informativus; 
 1. Abra o prompt de comando **como ADM**;
+1. Execute a seguinte instrução:
+   * `CorFlags.exe Informativus.exe /32BIT+`
+   * Se o comando foi executado corretamente, a seguinte tela será apresentada:
+![Corflags sucesso 01](https://i.imgur.com/E3WW0bc.png)
