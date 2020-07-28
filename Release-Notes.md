@@ -11,3 +11,4 @@
   * Intellisense;
 * Mudança de Framework: 4.7.2;
 * Alterações internas para armazenar configurações diversas;
+* Otimização na carga da Lista de tabelas; 
