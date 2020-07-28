@@ -17,4 +17,10 @@ Para isso, siga os seguinte passos:
    * `CorFlags.exe Informativus.exe /32BIT+`
    * Se o comando foi executado corretamente, a seguinte tela será apresentada:
 ![Corflags sucesso 01](https://i.imgur.com/E3WW0bc.png)
+   * Se o comando apresentar a mensagem:
+      * `corflags : error CF001 : Could not open file for writing`
+      * Certifique-se de que os passos 1 e 4 foram seguidos corretamente;       
 1. Abra o Informativus e tente fazer a conexão novamente;
+
+#### Se o erro persistir, verifique se o comando Corflags foi executado incorretamente:
+1. Com o Informativus aberto:
