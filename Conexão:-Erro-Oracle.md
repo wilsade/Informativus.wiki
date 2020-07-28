@@ -22,5 +22,5 @@ Para isso, siga os seguinte passos:
       * Certifique-se de que os passos 1 e 4 foram seguidos corretamente;       
 1. Abra o Informativus e tente fazer a conexão novamente;
 
-#### Se o erro persistir, verifique se o comando Corflags foi executado incorretamente:
-1. Com o Informativus aberto:
+Se o erro persistir, favor verificar se já existe [Issue](https://github.com/wilsade/Informativus/issues) sobre este assunto.
+Caso ainda tenha problemas, favor abrir uma Issue para que possamos analisar.
