@@ -10,7 +10,7 @@ Caso uma sessão tenha um arquivo salvo em disco e este arquivo tiver sofrido al
 * Do arquivo salvo; ou
 * Da última sessão;
 
-Não é possível fazer _merge_ entre as alterações.
+Não é possível fazer _merge_ dos conteúdos.
 
 Dependendo da escolha, o conteúdo será substituído na aba correspondente.
 
