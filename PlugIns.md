@@ -14,19 +14,21 @@
 
 ### Tela de conexão / Bases do Servidor
 
-![Mostrar bases do servidor SQL Server](https://i.imgur.com/UgFM9WZ.png)![Informacoes da base](https://i.imgur.com/aA1RoO1.png)
+![Mostrar bases do servidor SQL Server](https://i.imgur.com/6drpkH8.png)
+![Informacoes da base](https://i.imgur.com/Rgzf3aa.png)
 ***
 
 ### Barra de status
 
-![Tela principal - Informacoes base](https://i.imgur.com/nDE22La.png)
+![Tela principal - Informacoes base](https://i.imgur.com/0LftHR5.png)
 ***
 
 ### Dicionário de dados
 
-![](https://i.imgur.com/Jy0nS92.png)![Dicionario dados - Opcoes](https://i.imgur.com/bQI5spp.png)
+![Carregar dicionario](https://i.imgur.com/K1b4YGy.png)
+![Dicionario dados - Opcoes](https://i.imgur.com/Vq4qd6U.png)
 ***
 
 ### Resultado da consulta
 
-![](https://i.imgur.com/R4yXH0Y.png)
+![Menu resultado consulta](https://i.imgur.com/LVFxrRT.png)
