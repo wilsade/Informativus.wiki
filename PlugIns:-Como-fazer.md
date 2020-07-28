@@ -13,4 +13,4 @@ Basicamente, para implementar um PlugIn, é necessário:
 O Informativus irá copiar a sua DLL para a subpasta "PlugIns" presente no diretório de instalação.<br/>
 Também é possível apenas copiar sua DLL para a pasta "PlugIns".
 
-Para detalhes sobre cada _EntryPoint_ disponível, acesse o menu lateral.
+**Para detalhes sobre cada _EntryPoint_ disponível, acesse o menu lateral.**
