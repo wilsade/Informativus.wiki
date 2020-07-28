@@ -1,4 +1,4 @@
-O conteúdo das consultas é salvo automaticamente a cada 7 (sete) segundos:
+O conteúdo das consultas é salvo automaticamente a cada 7 (sete) segundos
 * o que chamamos de 'Sessão de querys'.
 
 Ao abrir o Informativus, a última sessão é carregada nas respectivas abas.<br/>
