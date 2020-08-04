@@ -9,3 +9,5 @@ Segue abaixo os passos necessários para implementar este PlugIn:
   * construtor sem parâmetros;
   * Decore com o atributo: WSP.Lib.PlugInIdentifier;
   * Implemente a interface: WSP.Lib.IWSPDataSourceQueryResult;
+
+Clique [aqui](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta) para ver um exemplo desta implementação.
