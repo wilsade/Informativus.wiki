@@ -9,4 +9,6 @@ Segue abaixo os passos necessários para implementar este PlugIn:
   * public;
   * construtor sem parâmetros;
   * Decore com o atributo: WSP.Lib.PlugInIdentifier;
-  * Implemente a interface: Informativus.Comuns.PlugIns.ILoadDatabasesInfo
+  * Implemente a interface: Informativus.Comuns.PlugIns.ILoadDatabasesInfo;
+
+Clique [aqui](https://github.com/wilsade/Informativus/blob/master/ExemploPlugIns/DatabaseInfoExample.cs) para ver um exemplo desta implementação.
