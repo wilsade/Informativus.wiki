@@ -10,3 +10,5 @@ Segue abaixo os passos necessários para implementar este PlugIn:
   * construtor sem parâmetros;
   * Decore com o atributo: WSP.Lib.PlugInIdentifier;
   * Implemente a interface: Informativus.Comuns.PlugIns.IDataGridViewDicionarioHandler;
+
+Clique [aqui](https://github.com/wilsade/Informativus/blob/master/ExemploPlugIns/DicionarioDadosContextMenuExample.cs) para ver um exemplo desta implementação.
