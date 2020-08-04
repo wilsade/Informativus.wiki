@@ -12,3 +12,5 @@ Segue abaixo os passos necessários para implementar este PlugIn:
   * Implemente a interface: Informativus.Comuns.PlugIns.IInformativusDicionario;
 
 **IMPORTANTE**: Apenas 1 (um) PlugIn de dicionário de dados é registrado.
+
+Clique [aqui](https://github.com/wilsade/Informativus/blob/master/ExemploPlugIns/DicionarioDadosExample.cs) para ver um exemplo desta implementação.
