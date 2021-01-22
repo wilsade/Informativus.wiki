@@ -1,3 +1,7 @@
+8.3.1.5
+* Ajuste de erro ao fechar conexão Oracle ([ver issue](https://github.com/wilsade/Informativus/issues/4)):
+* Ajuste ao carregar dicionário de dados em Oracle ([ver issue](https://github.com/wilsade/Informativus/issues/3))
+
 8.3.1.1
 * Alteracao no Metadata:
   * Ajuste ao recuperar índices;
