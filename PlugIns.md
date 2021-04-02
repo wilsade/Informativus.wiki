@@ -9,7 +9,7 @@
    2. É possível, por exemplo, gerar código com base no dicionário;
 4. [Resultado da consulta](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta):
    1. É possível, por exemplo, gerar código com base no resultado da consulta;
-5. [Botão no Menu principal]
+5. [Botão no Menu principal](https://github.com/wilsade/Informativus/wiki/PlugIns:-Bot%C3%A3o-no-Menu-principal)
    1. Definir um botão no Menu principal do Informativus;
    2. Você pode exibir configurações para o seu PlugIn e obter informações da conexão atual;
 
