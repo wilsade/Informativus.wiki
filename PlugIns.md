@@ -17,7 +17,7 @@
 
 ### Tela de conexão / Bases do Servidor
 
-![Mostrar bases do servidor SQL Server](https://i.imgur.com/6drpkH8.png)
+![Mostrar bases do servidor SQL Server](https://i.imgur.com/j8IzEXe.png)
 ![Informacoes da base](https://i.imgur.com/Rgzf3aa.png)
 ***
 
