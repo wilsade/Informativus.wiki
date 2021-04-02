@@ -35,3 +35,6 @@
 ### Resultado da consulta
 
 ![Menu resultado consulta](https://i.imgur.com/LVFxrRT.png)
+
+### Botão no Menu principal
+![Menu do Informativus - Botão](https://i.imgur.com/QVK8uQV.png)
