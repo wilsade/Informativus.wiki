@@ -1,3 +1,4 @@
+#### Fornecer um botão no Menu principal do Informativus
 Segue abaixo os passos necessários para implementar este PlugIn:
 
 * Crie um projeto Class Library, Framework 4.7.2;
