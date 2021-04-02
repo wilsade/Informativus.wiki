@@ -38,4 +38,4 @@
 ***
 
 ### Botão no Menu principal
-![Menu do Informativus - Botão](https://i.imgur.com/QVK8uQV.png)
+![Menu do Informativus - Botão](https://i.imgur.com/WSlZCy9.png)
