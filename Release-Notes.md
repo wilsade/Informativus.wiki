@@ -1,12 +1,12 @@
 8.4.1.x
 * Utilização de _Suite_ de componentes .NET;
+* Novo _EntryPoint_ de Plugin ([ver documentação](https://github.com/wilsade/Informativus/wiki/PlugIns:-Bot%C3%A3o-no-Menu-principal));
 * Mudança no Editor;
 * Mudança no componente de Menu (Ribbon);
-* Novo _EntryPoint_ de Plugin ([ver documentação](https://github.com/wilsade/Informativus/wiki/PlugIns:-Bot%C3%A3o-no-Menu-principal));
 * Mudança da tela de conexão;
 * Mudança no painel de tabelas;
-* Ajuste nos plugins de agrupamento ([ver issue](https://github.com/wilsade/Informativus/issues/2));
 * Mudança no armazenamento dos arquivos de configuração;
+* Ajuste nos plugins de agrupamento ([ver issue](https://github.com/wilsade/Informativus/issues/2));
 
 8.3.1.5
 * Ajuste de erro ao fechar conexão Oracle ([ver issue](https://github.com/wilsade/Informativus/issues/4)):
