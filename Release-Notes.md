@@ -1,5 +1,6 @@
 8.4.1.x
 * Utilização de _Suite_ de componentes .NET;
+* Mudança no Editor;
 * Mudança no componente de Menu (Ribbon);
 * Novo _EntryPoint_ de Plugin ([ver documentação](https://github.com/wilsade/Informativus/wiki/PlugIns:-Bot%C3%A3o-no-Menu-principal));
 * Mudança da tela de conexão;
