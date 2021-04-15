@@ -6,6 +6,7 @@
 * Mudança da tela de conexão;
 * Mudança no painel de tabelas;
 * Mudança no armazenamento dos arquivos de configuração;
+* Exibir os **segundos** de colunas **data/hora** na grid de resultado da consulta;
 * Ajuste nos plugins de agrupamento ([ver issue](https://github.com/wilsade/Informativus/issues/2));
 
 8.3.1.5
