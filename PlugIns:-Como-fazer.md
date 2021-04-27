@@ -7,7 +7,7 @@ Basicamente, para implementar um PlugIn, é necessário:
    1. Implementar uma interface;
 1. Compilar;
 1. Acessar o menu do Informativus:
-   1. Opções | PlugIns | Carregar PlugIn;
+   1. PlugIns | Gerenciar Plugins | Carregar PlugIn;
 1. Selecionar a sua DLL.
 
 O Informativus irá copiar a sua DLL para a subpasta "PlugIns" presente no diretório de instalação.<br/>
