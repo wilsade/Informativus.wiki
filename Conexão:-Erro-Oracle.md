@@ -5,7 +5,7 @@ Caso não seja possível estabelecer conexão com a base Oracle, certifique-se d
     * Com o Client x64, **NÃO É NECESSÁRIO** executar o _Corflags_;
     * Caso o Client x64 não tenha um instalador:
         * Baixe o arquivo .zip;
-        * Extrai para uma pasta qualquer;
+        * Extraia para uma pasta qualquer;
         * Coloque esta pasta no _**Path**_ da máquina;
     * Se você possui o Client x86 instalado, é necessário executar o _Corflags_. Siga as orientações abaixo;
 
