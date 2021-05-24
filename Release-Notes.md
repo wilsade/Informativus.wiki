@@ -9,6 +9,7 @@
 * Exibir os **segundos** de colunas **data/hora** na grid de resultado da consulta;
 * Ajuste nos plugins de agrupamento ([ver issue](https://github.com/wilsade/Informativus/issues/2));
 * Ajuste na leitura do arquivo TnsNames.ora ([ver issue](https://github.com/wilsade/Informativus/issues/13));
+* Intellisense apapa todo o texto ao ser completado ([ver issue](https://github.com/wilsade/Informativus/issues/7))
 
 8.3.1.5
 * Ajuste de erro ao fechar conexão Oracle ([ver issue](https://github.com/wilsade/Informativus/issues/4)):
