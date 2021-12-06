@@ -1,3 +1,6 @@
+8.4.2.x
+* Tela de busca incremental;
+
 8.4.1.x
 * Utilização de _Suite_ de componentes .NET;
 * Novo _EntryPoint_ de Plugin ([ver documentação](https://github.com/wilsade/Informativus/wiki/PlugIns:-Bot%C3%A3o-no-Menu-principal));
