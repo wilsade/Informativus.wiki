@@ -1,3 +1,6 @@
+8.4.3.x
+* Novos ícones;
+
 8.4.2.x
 * Tela de busca incremental;
 
