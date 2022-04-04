@@ -1,6 +1,5 @@
 8.4.3.x
 * Novos ícones;
-* Definir cor para a margem de numero de linhas;
 * Mudar a ordem dos botões de execução de consultas;
 * Parâmetro 'Cursor do topo' removido;
 * Parâmetro para exibir ou não o número das linhas no editor de consultas;
