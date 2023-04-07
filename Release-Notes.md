@@ -1,5 +1,6 @@
 8.4.4.x
 * Otimização na [medição do tempo de execução de comandos SQL](https://github.com/wilsade/Informativus/issues/17) quando há parâmetros preenchidos dinamicamente;
+* Ajuste na procura de texto no editor de consultas ([ver issue](https://github.com/wilsade/Informativus/issues/20));
 
 8.4.3.x
 * Novos ícones;
