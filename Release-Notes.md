@@ -1,6 +1,7 @@
 8.4.4.x
 * Otimização na [medição do tempo de execução de comandos SQL](https://github.com/wilsade/Informativus/issues/17) quando há parâmetros preenchidos dinamicamente;
-* Ajuste na procura de texto no editor de consultas ([ver issue](https://github.com/wilsade/Informativus/issues/20));
+* Ajuste na procura de texto no editor de consultas ([issue #20](https://github.com/wilsade/Informativus/issues/20));
+* Aumentar o comprimento do DropDown de conexões ([issue #21](https://github.com/wilsade/Informativus/issues/21))
 
 8.4.3.x
 * Novos ícones;
