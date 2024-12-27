@@ -13,7 +13,7 @@
    1. Definir um botão no Menu principal do Informativus;
    2. Você pode exibir configurações para o seu PlugIn e obter informações da conexão atual;
 6. [Editor de consultas](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-editor-de-consultas)
-  1. Definir menus de contexto no Editor de consultas;
+   1. Definir menus de contexto no Editor de consultas;
 
 ## Segue abaixo telas demonstrando o uso
 
