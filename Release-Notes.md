@@ -1,6 +1,7 @@
 8.4.5.1
 * Novo _EntryPoint_ para PlugIns:
   * [Menu de contexto](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-editor-de-consultas) no Editor de consultas;
+  * Correção de uso de NOLOCK em bancos Oracle na ([issue #23](https://github.com/wilsade/Informativus/issues/23)) geração de script de INSERT / UPDATE / DELETE;
 
 8.4.4.x
 * Otimização na [medição do tempo de execução de comandos SQL](https://github.com/wilsade/Informativus/issues/17) quando há parâmetros preenchidos dinamicamente;
