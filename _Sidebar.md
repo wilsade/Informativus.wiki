@@ -8,6 +8,6 @@
   * [Menu para Resultado de consulta](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-o-Resultado-de-consulta)
   * [Botão no Menu principal](https://github.com/wilsade/Informativus/wiki/PlugIns:-Bot%C3%A3o-no-Menu-principal)
   * [Menu para o editor de constultas](https://github.com/wilsade/Informativus/wiki/Menu-para-editor-de-consultas)
-* [Sessão de querys](https://github.com/wilsade/Informativus/wiki/Sess%C3%A3o-de-Querys)
+* [Sessão de querys](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-editor-de-consultas)
 * Tela de conexão
   * [Erro no Oracle](https://github.com/wilsade/Informativus/wiki/Conex%C3%A3o:-Erro-Oracle)
