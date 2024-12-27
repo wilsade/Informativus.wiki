@@ -1,3 +1,7 @@
+8.4.5.1
+* Novo _EntryPoint_ para PlugIns:
+  * [Menu de contexto](https://github.com/wilsade/Informativus/wiki/PlugIns:-Menu-para-editor-de-consultas) no Editor de consultas;
+
 8.4.4.x
 * Otimização na [medição do tempo de execução de comandos SQL](https://github.com/wilsade/Informativus/issues/17) quando há parâmetros preenchidos dinamicamente;
 * Ajuste na procura de texto no editor de consultas ([issue #20](https://github.com/wilsade/Informativus/issues/20));
