@@ -41,3 +41,8 @@
 
 ### Botão no Menu principal
 ![Menu do Informativus - Botão](https://i.imgur.com/WSlZCy9.png)
+***
+
+### Menu de contexto no Editor de consultas
+
+![Menu no editor](https://i.imgur.com/ZEJqaJo.png)
