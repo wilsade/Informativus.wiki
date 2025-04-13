@@ -1,3 +1,6 @@
+8.4.5.7
+* Otimização da consulta que lista os [campos de Chaves estrangeiras](https://github.com/wilsade/Informativus/issues/25);
+
 8.4.5.4
 * Suporte ao banco de dados: **SQLite**;
 * Novo _EntryPoint_ para PlugIns:
